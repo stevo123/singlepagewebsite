@@ -1,177 +1,122 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Marvin McKinney - Portfolio</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Steve Smith | UI Design &amp; Design Systems</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap"/>
     <link rel="stylesheet" href="./style.css"/>
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
   </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav>
-      <div id="home">
-        <div class="profile_name">
-          Marvin McKinney
-          <div class="contact_info">
-            <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          mmckinney@mail.com
-        </div>
-        <div style="clear:both;"></div>
-        <div class="contact_info">
-          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          +1-234-867-5309
-
-        </div>
-        </div>
-        <div class="topdiv">
-          <a class="topmenu" href="#about-me">About Me</a>
-          <a class="topmenu" href="#skills">Skills</a>
-          <a class="topmenu" href="#projects">Projects</a>
-          <a class="topmenu" href="#recommendations">Recommendations</a>
-        </div>
-      </div>    
-    </nav>
-
-    <!-- About Me -->
-    <section id="about-me" class="container">
-      <div>
-        <img src="html_finalprojimages/mmckinney.jpg" class="profile_image"/>
+  <body id="home">
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#home">Steve Smith</a>
+        <nav aria-label="Main navigation">
+          <a href="#about-me">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#recommendations">Recommendations</a>
+        </nav>
       </div>
+    </header>
 
-      <div>
-          <h1>
-            Hi, I'm Marvin McKinney! <img src="html_finalprojimages/waving-hand.png" width="60px"/>
-          </h1>
-          <p>
-            I'm a UX Engineer specializing in creating seamless user experiences with React components for scalable design systems. I bridge the gap between design and development, crafting components that enhance usability and ensure design consistency. With a strong foundation in HTML, CSS, and JavaScript, and hands-on React expertise, I deliver high-quality, user-centered solutions that elevate digital products.
-          </p>
-      </div>
-    </section>
-              
-    <!-- Skills -->
-    <section id="skills">
-      <h2>Skills</h2>
-      <div style="clear:both;"></div>
-
-      <div class="all_skills">
-        
-        <div class="skill">
-          <img src="html_finalprojimages/react.png"/>
-          <h6>React</h6>
-          <p>4 years experience</p>
+    <main class="shell">
+      <section id="about-me" class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="role">Senior UI Designer</p>
+          <h1 id="hero-title">Steve Smith</h1>
+          <p>I’m a senior UI designer with a background in branding, visual design, marketing, and UX/UI. I build design systems that help designers and developers create consistent web experiences.</p>
+          <p>My work includes building reusable Figma components, defining design tokens and themes, and documenting component behavior for handoff. I’m expanding my front-end skills through IBM coursework and exploring AI-assisted prototyping.</p>
         </div>
+        <figure class="portrait">
+          <img
+            src="html_finalprojimages/steve-smith-800.webp"
+            srcset="html_finalprojimages/steve-smith-400.webp 400w, html_finalprojimages/steve-smith-800.webp 800w"
+            sizes="(max-width: 42rem) min(90vw, 308px), 386px"
+            width="800"
+            height="1001"
+            alt="Portrait of Steve Smith"
+          />
+        </figure>
+      </section>
 
-        <div class="skill">
-          <img src="html_finalprojimages/html5.png"/>
-          <h6>HTML</h6>
-          <p>4 years experience</p>
-        </div>  
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skills-grid">
 
-        <div class="skill">
-          <img src="html_finalprojimages/js.jpeg"/>
-          <h6>JavaScript</h6>
-          <p>4 years experience</p>
-        </div>  
+          <div class="skill">
+            <h3>UI &amp; Visual Design</h3>
+            <p>Brand identity, typography, layout, and responsive interfaces</p>
+          </div>
 
-        <!-- Add more skills here -->
+          <div class="skill">
+            <h3>Figma &amp; Design Systems</h3>
+            <p>Reusable components, variants, variables, design tokens, and themes</p>
+          </div>
 
-        <div class="skill">
-          <img src="html_finalprojimages/CSS3.png"/>
-          <h6>CSS</h6>
-          <p>4 years experience</p>
+          <div class="skill">
+            <h3>Design Handoff &amp; QA</h3>
+            <p>Component documentation, library audits, and design-to-code alignment</p>
+          </div>
+
+          <div class="skill">
+            <h3>Front-End Development</h3>
+            <p>HTML, CSS, and JavaScript through coursework and hands-on projects</p>
+          </div>
+
+          <div class="skill">
+            <h3>Prototyping</h3>
+            <p>React and Storybook exploration, plus AI-assisted prototyping</p>
+          </div>
         </div>
+      </section>
 
-        <div class="skill">
-          <img src="html_finalprojimages/node.png"/>
-          <h6>Node.js</h6>
-          <p>4 years experience</p>
-        </div>  
-
-
-      </div>
-    </section>
-          
-    <!-- Projects -->
-    <section class="projects" id="projects">
-      <h2>
-        Projects
-      </h2>
-      <div style="clear:both;"></div>
-
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
         <div id="projects-container" class="projects-container">
-          <div class="project-card">
-            <h3>Carbon Design System Integration</h3>
-            <ul>
-              <li>Developed a suite of React components based on IBM's Carbon Design System, ensuring brand consistency and accessibility across a large-scale enterprise application. Collaborated with design and development teams to create reusable components, enhancing the application's scalability and user experience.</li>
-            </ul>
-          </div>
-          <hr>
-          <div class="project-card">
-            <h3>Interactive Analytics Dashboard</h3>
-            <ul>
-              <li>Created a responsive, data-driven dashboard for visualizing user analytics, using React and D3.js for dynamic charting and IBM Watson's AI services for insights. This project involved building modular components that allowed stakeholders to interact with complex data sets in real-time, improving decision-making and engagement.</li>
-            </ul>
-          </div>
-          <hr>
-          <div class="project-card">
-            <h3>Snowboarding Outfitter E-commerce Platform</h3>
-            <ul>
-              <li>Built a modular, React-based e-commerce site for a snowboarding outfitter, optimized for mobile and high seasonal traffic. Integrated Stripe for secure payments and collaborated with the marketing team to ensure brand consistency and seamless inventory integration.</li>
-            </ul>
-          </div>
-    </div>
-    </section>
-    <div style="clear:both;"></div>
+          <article class="project-card">
+            <h3>Website Theme Design System</h3>
+            <p>Refined reusable Figma components for a multi-theme website framework. Audited component variants and instances, clarified naming and behavior, and checked that library updates carried through to existing designs.</p>
+          </article>
+          <article class="project-card">
+            <h3>Storybook Workflow for Design Handoff</h3>
+            <p>Explored how Storybook could let designers inspect implemented component states and compare them with Figma. Helped define how design files, code, and documentation should stay aligned as the system changes.</p>
+          </article>
+          <article class="project-card">
+            <h3>IBM Front-End Portfolio</h3>
+            <p>Built this single-page portfolio for the IBM Front-End Developer Professional Certificate using HTML, CSS, and JavaScript, with section navigation and an interactive recommendation form.</p>
+          </article>
+        </div>
+      </section>
 
-    <!-- Recommendations -->
-    <section id="recommendations">
-      <h2>Recommendations</h2>
-      <div style="clear:both;"></div>
-      <div class="all_recommendations" id="all_recommendations">
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Marvin's expertise in React and IBM's Carbon Design System helped us launch a user-friendly dashboard quickly. His attention to detail and design consistency made a big difference in the final product.
-          <span>&#8221;</span>
+      <section id="recommendations" class="section" aria-labelledby="recommendations-title">
+        <h2 id="recommendations-title">Recommendations</h2>
+        <div class="recommendations-panel">
+          <div>
+            <p id="recommendation-note">Recommendations added here are visible until the page is refreshed.</p>
+            <div id="all_recommendations"></div>
+          </div>
+          <form id="contact">
+            <label for="new_recommendation">Leave a recommendation</label>
+            <textarea id="new_recommendation" rows="4" aria-describedby="recommendation-note" required></textarea>
+            <button type="submit">Submit recommendation</button>
+            <p id="recommendation-status" role="status"></p>
+          </form>
         </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Working with Marvin on the chatbot project was seamless. He brought complex ideas to life with ease and ensured the integration was flawless. Highly recommend his dedication and skill.
-          <span>&#8221;</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <strong>Steve Smith</strong>
+          <p>steve.smith@example.com (sample) <span>+1 (202) 555-0142 (sample)</span></p>
         </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Marvin's understanding of user experience and React components transformed our e-commerce platform. He crafted a solution that scales beautifully with our growing catalog. 
-          <span>&#8221;</span>
-        </div>
+        <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
       </div>
-    </section>
-
-    <!-- Recommendation Form -->
-    <section id="contact">
-      <div class="flex_center">
-        <fieldset>
-          <legend class="introduction">Leave a Recommendation</legend>          
-          <input type="text" placeholder="Name (Optional)"> <br/>
-          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
-          <div class="flex_center">
-            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
-          </div>
-        </fieldset>
-      </div>
-    </section>
-
-    <div class="iconbutton">
-      <a href="#home">
-        <!--Add the code here for the logo to appear and the icon to be actionable-->
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-      </a>
-    </div>
-
-    <div class="popup" id="popup" class="flex_center">
-      <img src="html_finalprojimages/checkmark--outline.svg"/>
-      <h3>You're the real MVP! Thanks for the recommendation, my dude!</h3>
-      <button onclick="showPopup(false)">Ok</button>
-    </div>
+    </footer>
   </body>
 </html>
